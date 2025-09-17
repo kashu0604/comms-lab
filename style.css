@@ -1,0 +1,342 @@
+/* to ensure control over styling of each element*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/*define attributes for all text on webiste */
+body {
+  font-family: 'Arial', sans-serif; 
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+
+/* visual attributes for main navigation section */
+.navigation {
+  position: fixed;
+  width: 100%;
+  background: #4a5f1a;
+  padding: 10px 0;
+  z-index: 1000;
+}
+/* places nav bar functions in the centre */
+.navigation ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+/* aligns dropdown menu options vertically */
+.navigation .dropdown-menu {
+  display: none; 
+  flex-direction: column;
+}
+
+.navigation li {
+  position: relative; 
+  margin: 0 20px;
+}
+
+/* text attributes for nav bar buttons */
+.navigation a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.navigation a:hover {
+  color: #a7bf6a;  /* changes color of text when hovered upon */
+}
+
+/* formatting for dropdown in navigation bar */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #4a5f1a; /* same as navbar */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: none; 
+  flex-direction: column; /* stacks the elements vertically */
+  border: 1px solid #fff; 
+  min-width: 120px;
+  text-align: left;
+}
+
+/* white border around buttons */
+.dropdown-menu li {
+  display: block;
+  border-bottom: 1px solid #fff;
+}
+
+.dropdown-menu li:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 20px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.dropdown-menu a:hover {
+  color: #a7bf6a; /* changes color of text when hovered upon */
+}
+
+/* shows dropdown only when hovered on */
+.dropdown:hover .dropdown-menu {
+  display: flex;
+}
+
+/* intro section */
+.intro {
+  height: 100vh; /* makes sure intro section covers full main screen */
+  background: url('bg1.JPG') center/cover;
+  display: flex;
+  flex-direction: column;  /* to stack elements on top of each other */
+  justify-content: center;
+  align-items: center;
+  color: #fff; /* color for text in intro section */
+}
+
+/* acts as a rectangle on top of image */
+.intro .overlay {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5); /* to slightly darken the bg image */
+  z-index: 1;
+}
+/* text attributes for intro section */
+.intro h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  z-index: 2;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  margin: 10px 0 20px;
+  z-index: 2
+}
+
+/* about section */
+/* visual formatting for about section */
+.about {
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  min-height: 100vh;
+  display: grid; /* grid format to position text and image carousel side by side */
+  grid-template-columns: 2fr 1fr; 
+  gap: 40px;
+  align-items: center; /* centre align attributes */
+  padding: 100px 20px;
+  max-width: 1200px;   
+  margin: 0 auto;
+}
+
+/* text formatting for about section */
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #4a5f1a;
+}
+.about p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* formatting for box dedicated to hold image carousel */
+.carousel {
+  position: relative;           
+  width: 320px;               /* fixed height and width */ 
+  height: 400px;                
+  margin: auto;                 
+  overflow: hidden;             /* hides extra image section */
+  border-radius: 10px;           
+}
+
+.carousel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;            /* keeps image aspect ratio while filling box */
+  border-radius: 10px;
+}
+
+/* formatting for the arrows */
+.arrow {
+  position: absolute;
+  top: 50%;                     
+  transform: translateY(-50%);  /* perfectly vertical center */
+  background: rgba(0, 0, 0, 0.4);  /* to indicate area of arrow */
+  color: #fff;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: background 0.3s ease;
+}
+
+.arrow:hover {
+  background: rgba(0, 0, 0, 0.7);  /* darkens arrow to bring attention to user */
+}
+
+.arrow.left {
+  left: 10px;                   /* stick to left side */
+}
+
+.arrow.right {
+  right: 10px;                  /* stick to right side */
+}
+
+/* violin container formatting */
+.violin-container {
+  display: flex;
+  flex-direction: column;   /* stack arrow, violin, and text vertically */
+  align-items: center;      /* center horizontally */
+  margin-top: 40px;
+  text-align: center;
+  position: relative;
+}
+
+.violin-arrow {
+  width: 30px;   /* adjust size of arrow image */
+  margin-bottom: 10px;
+  transform: rotate(90deg); /* if you want arrow pointing down */
+}
+
+/* floating notes formatting */
+.note {
+  position: absolute;
+  animation: floatUp 3s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-100px); /* straight up only */
+  }
+}
+
+
+/* watch section */
+.layout {
+  display: grid;   /* to position movie and comments section side by side */
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  padding: 100px 20px;
+}
+
+.video-holder {
+  width: 360px;              
+  aspect-ratio: 9 / 16;
+  margin: 0 auto;
+  border-radius: 10px;
+  overflow: hidden;          /* crops extra edges */         
+  display: flex;          /* aligns content easily  */
+  justify-content: center;
+  align-items: center;
+}
+
+/* ensures video fits within the parameters set for video container */
+.video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       
+}
+
+/* comments section */
+/* formatting for box to hold comments */
+.comments {
+  border: 1px solid #ddd;  /* slight grey border to mimic insta reel layout */
+  padding: 20px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;  /* stacks elements on top of each other */
+}
+
+.comments h3 {
+  margin-bottom: 10px;
+}
+
+.comments ul {
+  list-style: none;    /* no bullet points show up*/
+  margin-bottom: 20px;
+}
+
+.comment-footer {
+  margin-top: auto;  /* makes sure icons are always to the bottom no matter where other elements end*/
+  display: flex;
+  align-items: center;
+  justify-content: space-between;  /* arranges icons in footer horizontally*/
+}
+
+.comment-footer .icons i {
+  margin-right: 10px; /* padding between icons*/
+  cursor: pointer;  /* changes cursor to an icon*/
+}
+
+/* team section */
+.team {
+  padding: 60px 20px;
+  background: #f8f9fa; /* light gray background for contrast */
+  text-align: center;
+}
+/* text formatting for heading */
+.team h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #4a5f1a;
+  font-weight: bold;
+}
+/* grid format for proper alignment of members information */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 125px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+/* formatting for each box for members */
+.team-member {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08); /* gives slight shadow effect */
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-8px); /* this gives it a hover effect by raising the box by 8px when mouse hovers on it */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);  /* gives a slightly darker shadow effect when hovered on */
+}
+/* to fit the image within the box for each member */
+.team-member img {
+  width: 100%;
+  height: 410px;
+  object-fit: cover;
+  display: block;
+}
+/* text formatting for member descriptions */
+.team-member p {
+  padding: 20px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555;
+}
+

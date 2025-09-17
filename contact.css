@@ -1,0 +1,128 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* set common attributes for webpage */
+body {
+  font-family: 'Arial', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* navigation bar formatting */
+.navigation {
+  background: #4a5f1a;
+  padding: 10px 0;
+  text-align: center;
+}
+
+/* centers nav bar buttons */
+.navigation ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+}
+
+.navigation li {
+  margin: 0 20px;
+}
+
+/* text attributes for buttons */
+.navigation a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* changes text color of buttons when hovered upon */
+.navigation a:hover {
+  color: #a7bf6a;
+}
+
+/* contact section */
+/* formatting for box holding contact details */
+.contact {
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* gives slight black bg which empahsizes the form */
+  display: flex;
+  gap: 40px;
+}
+
+.contact-left, 
+.contact-right {
+  flex: 1;
+}
+
+/* contact form */
+
+/* text attributes */
+.contact-left h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #4a5f1a;
+}
+
+form {
+  display: flex;
+  flex-direction: column; /* stacks elements on top of each other */
+  gap: 15px;
+}
+
+/* formatting for the text boxes */
+input, textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: none;
+}
+/* formatting for button to submit contact form */
+button {
+  padding: 12px;
+  border: none;
+  background: #4a5f1a;
+  color: white;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #3a4c15;  /* changes color when button is hovered upon */
+}
+
+/* social media icons */
+.contact-right h2 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+  color: #4a5f1a;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  font-size: 2rem;
+}
+
+.social-icons i {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+/* color of icons share when hovered over */
+.social-icons i:hover {
+  color: #a7bf6a;
+}

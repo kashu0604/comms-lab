@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Performative Male Aesthetic</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- navigation -->
+  <header class="navigation">
+  <nav>
+    <ul>
+      <li class="dropdown">
+        <a href="#">HOME</a>
+        <ul class="dropdown-menu">
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#watch">WATCH</a></li>
+          <li><a href="#team">TEAM</a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+</header>
+
+  <!-- intro section -->
+  <section class="intro">
+    <div class="overlay"></div>
+    <h1>Day in the Life of a Performative Male</h1>
+    <p>Because being a man is an aesthetic.</p>
+  </section>
+
+  <!-- about section -->
+  <section id="about" class="about">
+    <div class="about-para">
+      <h2>About</h2>
+      <p>“Day in the Life of a Performative Male” is a playful snapshot of one guy’s perfectly curated day. From cracking open a philosophy book he may or may not understand, to grabbing an artisanal matcha and journaling his “deep” thoughts, every move is a performance. This short film pokes fun at the aesthetic-driven lifestyle culture plastered across Instagram — a soft, stylish satire of masculinity in the age of the front-facing camera.</p>
+      <div class="violin-container"> 
+        <img id="violin-icon" src="violin.jpg" alt="Violin" width="100" height="auto">
+        <img src="arrow.png" alt="Arrow" class="violin-arrow" width = 15 height="auto">
+        <p class="violin-note">Click for a surprise 🎶</p>
+        <audio id="violin-sound" src="violin.mp3"></audio>
+      </div>
+    </div>
+    <div class="carousel">
+      <div class="arrow left" onclick="prevImage()">
+        <i class="fas fa-chevron-left"></i>
+      </div>
+      <img id="carousel-image" src="mb1.JPG" alt="Carousel Image">
+      <div class="arrow right" onclick="nextImage()">
+        <i class="fas fa-chevron-right"></i>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- watch section -->
+  <section id="watch" class="watch">
+    <div class="layout">
+      <div class="video-holder">
+        <video class="video" src="movie.mp4" controls loop autoplay loop playsinline></video>
+      </div>
+      <div class="comments">
+        <h3>Day in the Life of a Performative Male</h3>
+        <ul>
+          <li><strong>shahadnt</strong> 3w - omg! ur so cool</li>
+          <li><strong>shataifa</strong> 3w - what books do u read?!</li>
+          <li><strong>kash0rCard</strong> 3w - wow ur so performative</li>
+        </ul>
+        <div class="comment-footer">
+          <div class="icons">
+            <i class="far fa-heart"></i>
+            <i class="far fa-comment"></i>
+            <i class="far fa-paper-plane"></i>
+          </div>
+          <span>100,000 likes</span>
+          <i class="far fa-bookmark"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- team section -->
+  <section id="team" class="team">
+  <h2>Meet the Team</h2>
+  <div class="team-grid">
+    <div class="team-member">
+      <img src="taif.jpeg" alt="Taif">
+      <p>Taif, also a sophomore majoring in Interactive Media, is a volleyball enthusiast who loves to wind down with anime in her free time.</p>
+    </div>
+    <div class="team-member">
+      <img src="kashish.JPG" alt="Kashish">
+      <p>Kashish is majoring in Computer Science and minoring in Interactive Media. She enjoys dancing, exploring creative outlets, and binge-watching her favorite shows.</p>
+    </div>
+    <div class="team-member">
+      <img src="morris.JPG" alt="Morris">
+      <p>Morris is a sophomore majoring in Psychology with a love for both music and sports. When he’s not buried in psych research, you’ll find him playing the violin or spiking volleyballs on the court.</p>
+    </div>
+  </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
